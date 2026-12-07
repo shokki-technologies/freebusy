@@ -11,11 +11,11 @@ require (
 	buf.build/gen/go/the-protobuf-project/rfc/protocolbuffers/go v1.36.12-20261026071831-3aba0422074b.2
 	cloud.google.com/go/longrunning v1.5.0
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.33.0
-	github.com/the-protobuf-project/cache v0.5.0
-	github.com/the-protobuf-project/mcp v1.7.9
+	github.com/the-protobuf-project/cache v0.5.1
+	github.com/the-protobuf-project/mcp v1.8.0
 	github.com/the-protobuf-project/runtime-go/agents v0.0.0-20261029160324-bb3b424dbd45
-	github.com/the-protobuf-project/service v0.5.0
-	github.com/the-protobuf-project/store v1.9.1
+	github.com/the-protobuf-project/service v0.7.0
+	github.com/the-protobuf-project/store v1.10.1
 	google.golang.org/genproto v0.0.0-20261019180522-ce908d29299b
 	google.golang.org/genproto/googleapis/api v0.0.0-20261110000943-09e21b237f2c
 	google.golang.org/grpc v1.85.0
