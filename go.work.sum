@@ -622,7 +622,9 @@ github.com/the-protobuf-project/protokit v1.3.5/go.mod h1:352liY5RpOxbfEUjZ20P25
 github.com/the-protobuf-project/protokit v1.3.8/go.mod h1:ig7HHt1Ru4E/k9mRcV0lcDbTVR1MGPJEW7DlmsE++CU=
 github.com/the-protobuf-project/protokit v1.4.0/go.mod h1:ig7HHt1Ru4E/k9mRcV0lcDbTVR1MGPJEW7DlmsE++CU=
 github.com/the-protobuf-project/protokit v1.4.1/go.mod h1:sHgcO7Z4/Lb0YLhr2jBqEdWKmc9+tbIwHNOdt37IfYM=
+github.com/the-protobuf-project/protokit v1.4.2/go.mod h1:sHgcO7Z4/Lb0YLhr2jBqEdWKmc9+tbIwHNOdt37IfYM=
 github.com/the-protobuf-project/runtime-go/telemetry v0.0.0-20261021141431-6d4588022f2b/go.mod h1:2XnLUtLO2nHO4F9MI7D7XK9WZibQmxCK6ty/Wo/n6m0=
+github.com/the-protobuf-project/store/plugin/entity v0.1.0/go.mod h1:VvbcKYYVGzG198KNojbBgssDY0OY+fReYA3g59ZLb0o=
 github.com/the-protobuf-project/telemetry/telemetry-go v0.0.0-20261021141513-5a35ba0e3bb7/go.mod h1:wr7SUpMA9nd5dvI2GC0l3IaqX8CF7I8uNN+NLhLwIM4=
 github.com/timandy/routine v1.1.6/go.mod h1:kXslgIosdY8LW0byTyPnenDgn4/azt2euufAq9rK51w=
 github.com/tklauser/go-sysconf v0.3.12/go.mod h1:Ho14jnntGE1fpdOqQEEaiKRpvIavV0hSfmBq8nJbHYI=
