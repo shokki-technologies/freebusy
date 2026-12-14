@@ -10,7 +10,7 @@ require (
 	buf.build/gen/go/the-protobuf-project/rfc/grpc/go v1.6.2-20261026071831-3aba0422074b.1
 	buf.build/gen/go/the-protobuf-project/rfc/protocolbuffers/go v1.36.12-20261026071831-3aba0422074b.2
 	cloud.google.com/go/longrunning v1.5.0
-	github.com/grpc-ecosystem/grpc-gateway/v2 v2.33.0
+	github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0
 	github.com/the-protobuf-project/cache v0.6.0
 	github.com/the-protobuf-project/mcp v1.10.0
 	github.com/the-protobuf-project/runtime-go/agents v0.1.0
@@ -29,7 +29,7 @@ require (
 	buf.build/gen/go/the-protobuf-project/store/grpc/go v1.6.2-00000000000000-892be01e8d45.1 // indirect
 	buf.build/gen/go/the-protobuf-project/store/protocolbuffers/go v1.36.12-00000000000000-892be01e8d45.2 // indirect
 	github.com/google/jsonschema-go v0.4.3 // indirect
-	github.com/modelcontextprotocol/go-sdk v1.9.0 // indirect
+	github.com/modelcontextprotocol/go-sdk v1.9.1 // indirect
 	github.com/segmentio/asm v1.2.1 // indirect
 	github.com/segmentio/encoding v0.5.4 // indirect
 	github.com/the-protobuf-project/runtime-go/telemetry v0.0.0-20261118052056-98385b147b4d // indirect
@@ -40,6 +40,5 @@ require (
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
-	golang.org/x/tools v0.52.1-0.20261106145633-d407941a339a // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261110000943-09e21b237f2c // indirect
 )
