@@ -42,8 +42,8 @@ github.com/the-protobuf-project/mcp v1.10.0 h1:aEZfyyvfSvQVK5+lLFGgjWy7VYQkaXv56
 github.com/the-protobuf-project/mcp v1.10.0/go.mod h1:lFbZxO2DcaVqwBm3/P83daRokTuTrnu4e0ENUg14bOs=
 github.com/the-protobuf-project/runtime-go/agents v0.1.0 h1:1QTR/pLBrmCgqfc4GS2xX+r0esQ6ZiPsKNpBf0Oy8zA=
 github.com/the-protobuf-project/runtime-go/agents v0.1.0/go.mod h1:La3blqDhAgxmkCMozLGxdRQsLboHRklDuod28xsgeBU=
-github.com/the-protobuf-project/runtime-go/telemetry v0.0.0-20261118052056-98385b147b4d h1:a7SHWO4RgMwOqtg7JPsWxay+OKd/j6Y3QZX0cSvhJ00=
-github.com/the-protobuf-project/runtime-go/telemetry v0.0.0-20261118052056-98385b147b4d/go.mod h1:2XnLUtLO2nHO4F9MI7D7XK9WZibQmxCK6ty/Wo/n6m0=
+github.com/the-protobuf-project/runtime-go/telemetry v0.1.0 h1:HsJgcR5maRdrfXT6hpGaG5sK2JnNXB82FTZRb92P9Vc=
+github.com/the-protobuf-project/runtime-go/telemetry v0.1.0/go.mod h1:2XnLUtLO2nHO4F9MI7D7XK9WZibQmxCK6ty/Wo/n6m0=
 github.com/the-protobuf-project/service v0.8.0 h1:eUN2I4hGJ79sB5lp4Apm/gNxX9TN78VANEgp87FDhVc=
 github.com/the-protobuf-project/service v0.8.0/go.mod h1:ONEFykdkxonICnIpPDc/fOFi7s3nbknOqTyhIry5Y2g=
 github.com/the-protobuf-project/store v1.12.0 h1:S7KrA3CWyUD1xsgXWM0c5NymcfzeeJv4P0o5FMSxfjk=
